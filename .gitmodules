@@ -1,9 +1,12 @@
 [submodule "frontend"]
 	path = frontend
 	url = https://github.com/litonglab/transhub_frontend
+	branch = main
 [submodule "backend"]
 	path = backend
 	url = https://github.com/litonglab/transhub_backend
+	branch = main
 [submodule "Transhub-Appendix"]
 	path = docs
 	url = https://github.com/litonglab/Transhub-Appendix
+	branch = main
